@@ -27,7 +27,7 @@
 
 ```python
 class Ange1oc(Cat):
-    experience = "6 years 11 months"
+    experience = "7 years"
     role = "Software Engineer"
     founder = "PhotoFlash.by"
 
